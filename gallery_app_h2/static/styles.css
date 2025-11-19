@@ -1,0 +1,16 @@
+h1{
+    text-align: center;
+    color: darkblue;
+    font-family: 'Courier New', Courier, monospace;
+}
+body{
+    background-color: #aab9c5;
+    margin: 20px;
+    padding: 20px;
+}
+img{
+    display: block;
+    margin: 20px auto;
+    border: 5px solid #333;
+    border-radius: 10px;
+}
